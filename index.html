@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OorjaX | The Energy Behind Progress</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #050505;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-y: auto;
+            overflow-x: hidden;
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .bg-glows {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .bg-glows::before {
+            content: '';
+            position: absolute;
+            width: 450px;
+            height: 450px;
+            background: #2ecc71;
+            filter: blur(180px);
+            opacity: .18;
+            top: -150px;
+            left: -120px;
+        }
+
+        .bg-glows::after {
+            content: '';
+            position: absolute;
+            width: 450px;
+            height: 450px;
+            background: #0f5fa9;
+            filter: blur(180px);
+            opacity: .18;
+            bottom: -150px;
+            right: -120px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            text-align: center;
+            z-index: 2;
+            margin: auto;
+        }
+
+        .logo {
+            width: 260px;
+            max-width: 90%;
+            margin-bottom: 35px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid #2ecc71;
+            border-radius: 50px;
+            color: #2ecc71;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #2ecc71;
+        }
+
+        p {
+            color: #bdbdbd;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .notify {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .notify input {
+            width: 320px;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            background: #111;
+            color: #fff;
+            outline: none;
+        }
+
+        .notify button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #2ecc71, #0f5fa9);
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .notify button:hover {
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .social {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social a {
+            color: #2ecc71;
+            text-decoration: none;
+            font-size: 15px;
+            transition: .3s;
+        }
+
+        .social a:hover {
+            color: #fff;
+        }
+
+        @media(max-width:600px) {
+
+            .logo {
+                width: 220px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .notify input {
+                width: 100%;
+            }
+
+            .notify button {
+                width: 100%;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="bg-glows"></div>
+
+    <div class="container">
+
+        <img src="oorjax.png" class="logo" alt="OorjaX Logo">
+        <br>
+        <div class="badge">
+            COMING SOON
+        </div>
+
+        <h1>We're Building <span>Something Powerful</span></h1>
+
+        <p>
+            Our website is currently under construction.
+            We're working hard to launch a platform that truly represents
+            <strong>OorjaX – The Energy Behind Progress.</strong>
+            Stay tuned for something exciting.
+        </p>
+
+        <!-- <form class="notify">
+<input type="email" placeholder="Enter your email address">
+<button type="submit">Notify Me</button>
+</form> -->
+
+        <div class="social">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+
+        <div class="footer">
+            © 2026 OorjaX. All Rights Reserved.
+        </div>
+
+    </div>
+
+</body>
+
+</html>
